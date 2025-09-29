@@ -1,0 +1,26 @@
+print ("1 addition ")
+print("2 subtraction ")
+print("3 multipication  ")
+print (" 4 division ")
+ 
+x = input("enter :")
+
+if x=="1":
+    num1 = (input("enter :"))
+    num2 = (input("enter :"))
+    sum = int(num1) + int(num2)
+    print (str(sum))
+elif x=="2":
+    num1 = float(input("enter :"))
+    num2 = float(input("enter :"))
+    print(num1 - num2)
+elif x=="3":
+    num1 = float(input("enter :"))
+    num2 = float(input("enter :"))
+    print(num1 * num2)
+elif x=="4":
+    num1 = float(input("enter :"))
+    num2 = float(input("enter :"))
+    print(num1 /num2)
+else:
+    print ("please enter valid no.")
